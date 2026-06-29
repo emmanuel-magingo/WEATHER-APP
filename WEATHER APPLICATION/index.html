@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kind xon Weather</title>
+    <meta name="description" content="Premium futuristic weather experience" />
+    <meta name="theme-color" content="#09112a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Kind xon Weather" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icon.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="aurora aurora-three"></div>
+    <div class="app-shell">
+      <main class="glass-panel">
+        <header class="topbar">
+          <div class="search-bar">
+            <span class="search-icon">⌕</span>
+            <input id="cityInput" type="text" placeholder="Search city or place" />
+            <button id="searchBtn" class="primary-btn">Search</button>
+          </div>
+          <div class="top-actions">
+            <button id="geoBtn" class="icon-btn" aria-label="Use current location">◎</button>
+            <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">☀</button>
+          </div>
+        </header>
+
+        <section class="hero-grid">
+          <div class="hero-card">
+            <div class="hero-topline">
+              <span class="status-pill">Live • Premium</span>
+              <span id="lastUpdated" class="muted">Updated just now</span>
+            </div>
+
+            <div class="hero-content">
+              <div class="weather-visual" id="weatherIllustration">
+                <div class="sun"></div>
+                <div class="cloud cloud-a"></div>
+                <div class="cloud cloud-b"></div>
+                <div class="cloud cloud-c"></div>
+                <div class="rain-stream"></div>
+                <div class="snow-flakes"></div>
+                <div class="mist"></div>
+              </div>
+
+              <div class="hero-copy">
+                <h1 id="temperature">24°</h1>
+                <div>
+                  <h2 id="cityName">San Francisco</h2>
+                  <p id="condition">Clear sky</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric-card">
+                <span>Wind</span>
+                <strong id="wind">7 km/h</strong>
+              </div>
+              <div class="metric-card">
+                <span>Humidity</span>
+                <strong id="humidity">54%</strong>
+              </div>
+              <div class="metric-card">
+                <span>Visibility</span>
+                <strong id="visibility">14 km</strong>
+              </div>
+            </div>
+          </div>
+
+          <aside class="detail-card">
+            <div class="section-title">Atmosphere</div>
+            <div class="detail-grid">
+              <div class="detail-item">
+                <span>Feels Like</span>
+                <strong id="feelsLike">23°</strong>
+              </div>
+              <div class="detail-item">
+                <span>Sunrise</span>
+                <strong id="sunrise">06:12</strong>
+              </div>
+              <div class="detail-item">
+                <span>Sunset</span>
+                <strong id="sunset">20:08</strong>
+              </div>
+              <div class="detail-item">
+                <span>UV Index</span>
+                <strong id="uvIndex">4</strong>
+              </div>
+              <div class="detail-item">
+                <span>Air Quality</span>
+                <strong id="airQuality">Good</strong>
+              </div>
+              <div class="detail-item">
+                <span>Pressure</span>
+                <strong id="pressure">1013 hPa</strong>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="forecast-section">
+          <div class="section-title">Hourly forecast</div>
+          <div id="hourlyForecast" class="hourly-row"></div>
+        </section>
+
+        <section class="forecast-section">
+          <div class="section-title">7-day outlook</div>
+          <div id="dailyForecast" class="daily-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="weatherParticles" class="weather-particles"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

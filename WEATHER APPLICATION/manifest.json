@@ -1,0 +1,27 @@
+{
+  "name": "Kind xon Weather",
+  "short_name": "Kindx",
+  "description": "Premium futuristic weather experience with glassmorphism and dynamic forecasts.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "browser"],
+  "background_color": "#09112a",
+  "theme_color": "#09112a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
